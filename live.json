@@ -11,8 +11,8 @@
   "tomorrow_line": "best view 08:00, 09:00 and 10:00 (excellent)"
  },
  "weather": {
-  "checked_at": "2026-11-29T10:48:14Z",
-  "checked_label": "29 Nov",
+  "checked_at": "2026-11-30T10:47:42Z",
+  "checked_label": "30 Nov",
   "days": {
    "2026-11-22": {
     "london": {
@@ -77,21 +77,21 @@
    },
    "2026-11-30": {
     "tokyo": {
-     "desc": "plenty of sun",
+     "desc": "clear",
      "hi": 16,
      "lo": 7
     }
    },
    "2026-12-01": {
     "hongkong": {
-     "desc": "mostly sunny",
+     "desc": "sunny intervals",
      "hi": 26,
      "lo": 22
     },
     "tokyo": {
      "desc": "plenty of sun",
-     "hi": 22,
-     "lo": 10
+     "hi": 21,
+     "lo": 9
     }
    },
    "2026-12-02": {
@@ -103,9 +103,9 @@
    },
    "2026-12-03": {
     "hongkong": {
-     "desc": "very warm, humid",
+     "desc": "humid, cloudy",
      "hi": 28,
-     "lo": 23
+     "lo": 24
     }
    },
    "2026-12-04": {
@@ -118,14 +118,14 @@
    "2026-12-05": {
     "hongkong": {
      "desc": "morning showers",
-     "hi": 28,
+     "hi": 27,
      "lo": 24
     }
    },
    "2026-12-06": {
     "london": {
      "desc": "cloudy",
-     "hi": 7,
+     "hi": 8,
      "lo": 4
     }
    }
@@ -133,8 +133,8 @@
   "source": "AccuWeather"
  },
  "foliage": {
-  "checked_at": "2026-11-29T10:48:14Z",
-  "checked_label": "29 Nov",
+  "checked_at": "2026-11-30T10:47:42Z",
+  "checked_label": "30 Nov",
   "cities": {
    "kyoto": {
     "basis": "typical",
