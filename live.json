@@ -11,8 +11,8 @@
   "tomorrow_line": "best view 08:00, 09:00 and 10:00 (excellent)"
  },
  "weather": {
-  "checked_at": "2026-12-01T10:47:38Z",
-  "checked_label": "1 Dec",
+  "checked_at": "2026-12-02T10:48:45Z",
+  "checked_label": "2 Dec",
   "days": {
    "2026-11-22": {
     "london": {
@@ -103,7 +103,7 @@
    },
    "2026-12-03": {
     "hongkong": {
-     "desc": "humid, rather cloudy",
+     "desc": "sunny and humid",
      "hi": 28,
      "lo": 23
     }
@@ -111,7 +111,7 @@
    "2026-12-04": {
     "hongkong": {
      "desc": "mostly cloudy, breezy",
-     "hi": 26,
+     "hi": 25,
      "lo": 23
     }
    },
@@ -125,16 +125,16 @@
    "2026-12-06": {
     "london": {
      "desc": "cloudy",
-     "hi": 8,
-     "lo": 5
+     "hi": 9,
+     "lo": 6
     }
    }
   },
   "source": "AccuWeather"
  },
  "foliage": {
-  "checked_at": "2026-12-01T10:47:38Z",
-  "checked_label": "1 Dec",
+  "checked_at": "2026-12-02T10:48:45Z",
+  "checked_label": "2 Dec",
   "cities": {
    "kyoto": {
     "basis": "typical",
